@@ -35,4 +35,5 @@ public class WelcomerTest {
 	@Test
 	public void testHunter() {
 	assertThat(welcomer.Hunter(), containsString("hunter"));
+	}
 }
