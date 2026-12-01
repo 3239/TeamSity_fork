@@ -14,6 +14,6 @@ public class Welcomer{
 		return "something in the wasy";
 	}
 	public String Hunter(){
-	return "hunter, are you crazy?"
+	return "hunter, are you crazy?";
 	}
 }
